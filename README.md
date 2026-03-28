@@ -112,3 +112,10 @@ npm run dev
 
 ## Contributing
 Contributions and feature reviews are welcome. Please open up an issue to raise bugs or feature requests!
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-28
